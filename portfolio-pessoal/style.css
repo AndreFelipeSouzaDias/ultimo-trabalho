@@ -1,0 +1,148 @@
+:root {
+    --azul: #2457a6;
+    --verde: #4f7b5f;
+    --laranja: #b56a3c;
+    --fundo: #eef1f4;
+    --texto: #20242a;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+.menu {
+    background: #313840;
+}
+
+.topo {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 110px 0 50px;
+    background: #dfe8f3;
+    border-bottom: 3px solid var(--azul);
+}
+
+.texto-pequeno {
+    color: var(--azul);
+}
+
+.foto-perfil {
+    width: 300px;
+    height: 300px;
+    max-width: 85%;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+    border-radius: 20px;
+    box-shadow: 4px 4px 0 #aeb8c5;
+}
+
+.btn-laranja {
+    background: var(--laranja);
+    color: #ffffff;
+    border: 2px solid var(--laranja);
+    border-radius: 6px;
+}
+
+.btn-laranja:hover {
+    background: #96552f;
+    color: #ffffff;
+}
+
+.secao {
+    padding: 55px 0;
+}
+
+.fundo-cinza {
+    background: #e3e6ea;
+    border-top: 1px solid #cbd0d5;
+    border-bottom: 1px solid #cbd0d5;
+}
+
+.titulo {
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.subtitulo {
+    margin-bottom: 28px;
+    color: #606770;
+}
+
+.cartao {
+    border: 1px solid #c5cbd1;
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+.progress {
+    height: 18px;
+    border: 1px solid #bcc4cc;
+    border-radius: 4px;
+}
+
+.progress-bar {
+    background: var(--azul);
+}
+
+.data {
+    color: var(--azul);
+    font-weight: 700;
+}
+
+.recente {
+    border: 2px solid var(--laranja);
+}
+
+.foto-interesse {
+    height: 170px;
+    object-fit: cover;
+    border-bottom: 1px solid #c5cbd1;
+}
+
+.rodape {
+    background: #313840;
+    color: white;
+    padding: 20px;
+}
+
+body.modo-escuro {
+    --fundo: #25282c;
+    --texto: #eeeeee;
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+body.modo-escuro .topo {
+    background: #30363d;
+    border-bottom-color: #91add4;
+}
+
+body.modo-escuro .fundo-cinza {
+    background: #2d3135;
+    border-color: #454b51;
+}
+
+body.modo-escuro .cartao {
+    background: #34393e;
+    color: #ffffff;
+    border-color: #555d64;
+}
+
+body.modo-escuro .subtitulo {
+    color: #c9cdd2;
+}
+
+@media (max-width: 768px) {
+    .topo {
+        text-align: center;
+        padding-top: 120px;
+    }
+
+    .foto-perfil {
+        width: 230px;
+        height: 230px;
+    }
+}
